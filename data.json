@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "04/12/2026 as 07:29 (Brasilia)",
+  "lastUpdated": "04/12/2026 as 16:37 (Brasilia)",
   "stocks": [
     {
       "ticker": "DIRR3",
@@ -55,7 +55,7 @@
       "roe": "7,0%",
       "p12m": -29.17,
       "pYtd": -27.23,
-      "hasNew": false
+      "hasNew": true
     },
     {
       "ticker": "ENJU3",
@@ -166,6 +166,12 @@
       "type": "cvm",
       "items": [
         {
+          "date": "04/12/2026",
+          "badge": "CO",
+          "label": "Investor Day 2026",
+          "url": "#"
+        },
+        {
           "date": "11/11/2026",
           "badge": "FR",
           "label": "Remuneração aos acionistas para 2026 e 2027",
@@ -217,12 +223,6 @@
           "date": "28/07/2026",
           "badge": "CO",
           "label": "Período de Silêncio 2T26",
-          "url": "#"
-        },
-        {
-          "date": "22/07/2026",
-          "badge": "CO",
-          "label": "Medida Provisória 1376",
           "url": "#"
         }
       ]
