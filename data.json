@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "04/12/2026 as 23:44 (Brasilia)",
+  "lastUpdated": "07/12/2026 as 21:21 (Brasilia)",
   "stocks": [
     {
       "ticker": "DIRR3",
@@ -13,7 +13,7 @@
       "roe": "32,9%",
       "p12m": -46.06,
       "pYtd": -37.46,
-      "hasNew": false
+      "hasNew": true
     },
     {
       "ticker": "INBR32",
@@ -83,13 +83,19 @@
       "roe": "-0,3%",
       "p12m": -49.73,
       "pYtd": -50.03,
-      "hasNew": true
+      "hasNew": false
     }
   ],
   "fatos": {
     "DIRR3": {
       "type": "cvm",
       "items": [
+        {
+          "date": "07/12/2026",
+          "badge": "FR",
+          "label": "Memorandum de entendimentos",
+          "url": "#"
+        },
         {
           "date": "14/10/2026",
           "badge": "CO",
@@ -142,12 +148,6 @@
           "date": "13/11/2025",
           "badge": "CO",
           "label": "Apresentação Institucional 3T25",
-          "url": "#"
-        },
-        {
-          "date": "13/11/2025",
-          "badge": "CO",
-          "label": "Resultado 3T25",
           "url": "#"
         }
       ]
