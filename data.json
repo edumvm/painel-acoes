@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "08/12/2026 as 19:14 (Brasilia)",
+  "lastUpdated": "09/12/2026 as 02:16 (Brasilia)",
   "stocks": [
     {
       "ticker": "DIRR3",
       "company": "Direcional",
       "currency": "BRL",
-      "price": "8,75",
-      "priceDate": "07/12/2026",
-      "pl": "5,51x",
-      "pvp": "1,81x",
-      "dy": "17,7%",
+      "price": "8,56",
+      "priceDate": "08/12/2026",
+      "pl": "5,39x",
+      "pvp": "1,77x",
+      "dy": "18,1%",
       "roe": "32,9%",
-      "p12m": -43.58,
-      "pYtd": -38.03,
+      "p12m": -44.8,
+      "pYtd": -39.38,
       "hasNew": true
     },
     {
@@ -47,42 +47,42 @@
       "ticker": "BBAS3",
       "company": "Banco do Brasil",
       "currency": "BRL",
-      "price": "15,04",
-      "priceDate": "07/12/2026",
-      "pl": "6,81x",
-      "pvp": "0,48x",
-      "dy": "3,8%",
+      "price": "16,16",
+      "priceDate": "08/12/2026",
+      "pl": "7,31x",
+      "pvp": "0,51x",
+      "dy": "3,5%",
       "roe": "7,0%",
-      "p12m": -27.47,
-      "pYtd": -29.98,
+      "p12m": -22.06,
+      "pYtd": -24.77,
       "hasNew": true
     },
     {
       "ticker": "ENJU3",
       "company": "Enjoei",
       "currency": "BRL",
-      "price": "6,19",
-      "priceDate": "07/12/2026",
+      "price": "5,97",
+      "priceDate": "08/12/2026",
       "pl": "Prejuizo",
-      "pvp": "0,65x",
-      "dy": "32,6%",
+      "pvp": "0,62x",
+      "dy": "33,8%",
       "roe": "-34,2%",
-      "p12m": -23.97,
-      "pYtd": -27.53,
+      "p12m": -26.68,
+      "pYtd": -30.11,
       "hasNew": false
     },
     {
       "ticker": "HAPV3",
       "company": "Hapvida",
       "currency": "BRL",
-      "price": "7,32",
-      "priceDate": "07/12/2026",
+      "price": "7,14",
+      "priceDate": "08/12/2026",
       "pl": "Prejuizo",
-      "pvp": "0,08x",
+      "pvp": "0,07x",
       "dy": "0,0%",
       "roe": "-0,3%",
-      "p12m": -49.41,
-      "pYtd": -50.31,
+      "p12m": -50.66,
+      "pYtd": -51.53,
       "hasNew": false
     }
   ],
@@ -166,6 +166,12 @@
       "type": "cvm",
       "items": [
         {
+          "date": "08/12/2026",
+          "badge": "CO",
+          "label": "Investor Day 2026",
+          "url": "#"
+        },
+        {
           "date": "04/12/2026",
           "badge": "CO",
           "label": "Investor Day 2026",
@@ -217,12 +223,6 @@
           "date": "12/08/2026",
           "badge": "FR",
           "label": "Remuneração Complementar aos Acionistas 2T26",
-          "url": "#"
-        },
-        {
-          "date": "28/07/2026",
-          "badge": "CO",
-          "label": "Período de Silêncio 2T26",
           "url": "#"
         }
       ]
