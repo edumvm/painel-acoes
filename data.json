@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "11/12/2026 as 07:45 (Brasilia)",
+  "lastUpdated": "12/12/2026 as 00:58 (Brasilia)",
   "stocks": [
     {
       "ticker": "DIRR3",
       "company": "Direcional",
       "currency": "BRL",
-      "price": "8,69",
-      "priceDate": "10/12/2026",
-      "pl": "5,47x",
-      "pvp": "1,80x",
-      "dy": "17,8%",
+      "price": "8,75",
+      "priceDate": "11/12/2026",
+      "pl": "5,51x",
+      "pvp": "1,81x",
+      "dy": "17,7%",
       "roe": "32,9%",
-      "p12m": -44.26,
-      "pYtd": -38.46,
+      "p12m": -44.64,
+      "pYtd": -38.03,
       "hasNew": true
     },
     {
@@ -47,42 +47,42 @@
       "ticker": "BBAS3",
       "company": "Banco do Brasil",
       "currency": "BRL",
-      "price": "15,62",
-      "priceDate": "10/12/2026",
-      "pl": "7,07x",
-      "pvp": "0,49x",
+      "price": "15,30",
+      "priceDate": "11/12/2026",
+      "pl": "6,92x",
+      "pvp": "0,48x",
       "dy": "3,7%",
       "roe": "7,0%",
-      "p12m": -25.83,
-      "pYtd": -27.28,
+      "p12m": -27.71,
+      "pYtd": -28.77,
       "hasNew": true
     },
     {
       "ticker": "ENJU3",
       "company": "Enjoei",
       "currency": "BRL",
-      "price": "6,26",
-      "priceDate": "10/12/2026",
+      "price": "6,66",
+      "priceDate": "11/12/2026",
       "pl": "Prejuizo",
-      "pvp": "0,65x",
-      "dy": "32,2%",
+      "pvp": "0,70x",
+      "dy": "30,3%",
       "roe": "-34,2%",
-      "p12m": -22.36,
-      "pYtd": -26.72,
+      "p12m": -18.2,
+      "pYtd": -22.03,
       "hasNew": false
     },
     {
       "ticker": "HAPV3",
       "company": "Hapvida",
       "currency": "BRL",
-      "price": "6,64",
-      "priceDate": "10/12/2026",
+      "price": "5,95",
+      "priceDate": "11/12/2026",
       "pl": "Prejuizo",
-      "pvp": "0,07x",
+      "pvp": "0,06x",
       "dy": "0,0%",
       "roe": "-0,3%",
-      "p12m": -50.85,
-      "pYtd": -54.92,
+      "p12m": -55.86,
+      "pYtd": -59.61,
       "hasNew": false
     }
   ],
@@ -166,6 +166,12 @@
       "type": "cvm",
       "items": [
         {
+          "date": "11/12/2026",
+          "badge": "CO",
+          "label": "Complemento ao Comunicado ao Mercado de 10.12.2026",
+          "url": "#"
+        },
+        {
           "date": "08/12/2026",
           "badge": "CO",
           "label": "Investor Day 2026",
@@ -217,12 +223,6 @@
           "date": "19/08/2026",
           "badge": "FR",
           "label": "JCP antecipação 3T26",
-          "url": "#"
-        },
-        {
-          "date": "12/08/2026",
-          "badge": "FR",
-          "label": "Remuneração Complementar aos Acionistas 2T26",
           "url": "#"
         }
       ]
