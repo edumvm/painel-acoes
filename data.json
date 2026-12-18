@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "17/12/2026 as 14:06 (Brasilia)",
+  "lastUpdated": "17/12/2026 as 21:08 (Brasilia)",
   "stocks": [
     {
       "ticker": "DIRR3",
       "company": "Direcional",
       "currency": "BRL",
-      "price": "8,67",
-      "priceDate": "15/12/2026",
-      "pl": "5,46x",
-      "pvp": "1,80x",
-      "dy": "17,9%",
+      "price": "9,00",
+      "priceDate": "16/12/2026",
+      "pl": "5,66x",
+      "pvp": "1,86x",
+      "dy": "0,0%",
       "roe": "32,9%",
-      "p12m": -45.68,
-      "pYtd": -38.6,
+      "p12m": -43.29,
+      "pYtd": -36.26,
       "hasNew": true
     },
     {
@@ -47,42 +47,42 @@
       "ticker": "BBAS3",
       "company": "Banco do Brasil",
       "currency": "BRL",
-      "price": "14,93",
-      "priceDate": "15/12/2026",
-      "pl": "6,76x",
-      "pvp": "0,47x",
-      "dy": "3,8%",
+      "price": "15,31",
+      "priceDate": "16/12/2026",
+      "pl": "6,93x",
+      "pvp": "0,48x",
+      "dy": "3,7%",
       "roe": "7,0%",
-      "p12m": -29.79,
-      "pYtd": -30.49,
+      "p12m": -29.02,
+      "pYtd": -28.72,
       "hasNew": true
     },
     {
       "ticker": "ENJU3",
       "company": "Enjoei",
       "currency": "BRL",
-      "price": "6,55",
-      "priceDate": "15/12/2026",
+      "price": "6,70",
+      "priceDate": "16/12/2026",
       "pl": "Prejuizo",
-      "pvp": "0,69x",
-      "dy": "30,8%",
+      "pvp": "0,70x",
+      "dy": "30,1%",
       "roe": "-34,2%",
-      "p12m": -22.6,
-      "pYtd": -23.32,
+      "p12m": -20.07,
+      "pYtd": -21.56,
       "hasNew": false
     },
     {
       "ticker": "HAPV3",
       "company": "Hapvida",
       "currency": "BRL",
-      "price": "5,33",
-      "priceDate": "15/12/2026",
+      "price": "5,58",
+      "priceDate": "16/12/2026",
       "pl": "Prejuizo",
       "pvp": "0,06x",
       "dy": "0,0%",
       "roe": "-0,3%",
-      "p12m": -63.74,
-      "pYtd": -63.82,
+      "p12m": -63.51,
+      "pYtd": -62.12,
       "hasNew": false
     }
   ],
@@ -90,6 +90,12 @@
     "DIRR3": {
       "type": "cvm",
       "items": [
+        {
+          "date": "17/12/2026",
+          "badge": "FR",
+          "label": "Distribuição de Dividendos",
+          "url": "#"
+        },
         {
           "date": "07/12/2026",
           "badge": "FR",
@@ -142,12 +148,6 @@
           "date": "10/12/2025",
           "badge": "FR",
           "label": "Distribuição de Dividendos",
-          "url": "#"
-        },
-        {
-          "date": "13/11/2025",
-          "badge": "CO",
-          "label": "Apresentação Institucional 3T25",
           "url": "#"
         }
       ]
