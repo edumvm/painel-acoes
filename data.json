@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "21/12/2026 as 23:31 (Brasilia)",
+  "lastUpdated": "22/12/2026 as 14:51 (Brasilia)",
   "stocks": [
     {
       "ticker": "DIRR3",
@@ -55,7 +55,7 @@
       "roe": "7,0%",
       "p12m": -28.94,
       "pYtd": -30.49,
-      "hasNew": true
+      "hasNew": false
     },
     {
       "ticker": "ENJU3",
