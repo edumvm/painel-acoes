@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "25/12/2026 as 21:50 (Brasilia)",
+  "lastUpdated": "28/12/2026 as 18:23 (Brasilia)",
   "stocks": [
     {
       "ticker": "DIRR3",
@@ -13,7 +13,7 @@
       "roe": "32,9%",
       "p12m": -29.9,
       "pYtd": -33.57,
-      "hasNew": true
+      "hasNew": false
     },
     {
       "ticker": "INBR32",
