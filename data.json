@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "29/12/2026 as 15:34 (Brasilia)",
+  "lastUpdated": "29/12/2026 as 22:45 (Brasilia)",
   "stocks": [
     {
       "ticker": "DIRR3",
       "company": "Direcional",
       "currency": "BRL",
-      "price": "9,32",
-      "priceDate": "28/12/2026",
-      "pl": "5,87x",
-      "pvp": "1,93x",
-      "dy": "0,0%",
+      "price": "8,82",
+      "priceDate": "29/12/2026",
+      "pl": "5,55x",
+      "pvp": "1,83x",
+      "dy": "5,7%",
       "roe": "32,9%",
       "p12m": -33.57,
       "pYtd": -33.99,
@@ -47,42 +47,42 @@
       "ticker": "BBAS3",
       "company": "Banco do Brasil",
       "currency": "BRL",
-      "price": "14,55",
-      "priceDate": "28/12/2026",
-      "pl": "6,58x",
-      "pvp": "0,46x",
-      "dy": "3,9%",
+      "price": "14,92",
+      "priceDate": "29/12/2026",
+      "pl": "6,75x",
+      "pvp": "0,47x",
+      "dy": "3,8%",
       "roe": "7,0%",
-      "p12m": -32.04,
-      "pYtd": -32.26,
-      "hasNew": false
+      "p12m": -30.32,
+      "pYtd": -30.54,
+      "hasNew": true
     },
     {
       "ticker": "ENJU3",
       "company": "Enjoei",
       "currency": "BRL",
-      "price": "6,49",
-      "priceDate": "28/12/2026",
+      "price": "6,60",
+      "priceDate": "29/12/2026",
       "pl": "Prejuizo",
-      "pvp": "0,68x",
-      "dy": "31,1%",
+      "pvp": "0,69x",
+      "dy": "30,6%",
       "roe": "-34,2%",
-      "p12m": -24.72,
-      "pYtd": -24.02,
+      "p12m": -23.44,
+      "pYtd": -22.73,
       "hasNew": false
     },
     {
       "ticker": "HAPV3",
       "company": "Hapvida",
       "currency": "BRL",
-      "price": "4,92",
-      "priceDate": "28/12/2026",
+      "price": "5,25",
+      "priceDate": "29/12/2026",
       "pl": "Prejuizo",
       "pvp": "0,05x",
       "dy": "0,0%",
       "roe": "-0,3%",
-      "p12m": -66.19,
-      "pYtd": -66.6,
+      "p12m": -63.92,
+      "pYtd": -64.36,
       "hasNew": false
     }
   ],
@@ -166,6 +166,12 @@
       "type": "cvm",
       "items": [
         {
+          "date": "29/12/2026",
+          "badge": "FR",
+          "label": "Nomeação Presidente Banco do Brasil",
+          "url": "#"
+        },
+        {
           "date": "11/12/2026",
           "badge": "CO",
           "label": "Complemento ao Comunicado ao Mercado de 10.12.2026",
@@ -217,12 +223,6 @@
           "date": "01/09/2026",
           "badge": "CO",
           "label": "Atualização do valor JCP Complementar até a data base.",
-          "url": "#"
-        },
-        {
-          "date": "19/08/2026",
-          "badge": "FR",
-          "label": "JCP antecipação 3T26",
           "url": "#"
         }
       ]
